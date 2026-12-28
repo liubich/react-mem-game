@@ -14,7 +14,7 @@
     "react-app-rewired": "2.1.6",
     "redux-immutable-state-invariant": "2.1.0",
     "stylelint": "18.3.0",
-    "stylelint-config-standard": "20.0.0"
+    "stylelint-config-standard": "41.1.0"
   },
   "repository": {
     "type": "git",
